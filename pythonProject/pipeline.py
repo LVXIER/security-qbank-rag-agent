@@ -42,9 +42,9 @@ class SearchPipeline:
 if __name__ == "__main__":
     pipe = SearchPipeline()
     queries = [
-        "ZTNA 不支持与哪个产品联动?",
+        "类型1不支持与哪个产品联动?",
         "工作空间内剪切板数据怎么导出到空间外?",
-        "零信任三层应用需要客户端吗?",
+        "公司软件三层应用需要客户端吗?",
     ]
     for q in queries:
         out = pipe.search(q, recall_k=20, rrf_keep=20, final_k=5)

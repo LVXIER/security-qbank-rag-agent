@@ -18,7 +18,7 @@ def split_pages(text):
     """返回 [(page_num, line), ...]，去掉分页符本身"""
     lines = text.splitlines()
     result = []
-    current_page = 1
+    current_page = 1    
     for line in lines:
         m = re.match(r'=====\s*Page\s+(\d+)\s*=====', line.strip())
         if m:
@@ -281,7 +281,7 @@ def main(input_path, questions_out, statements_out):
 
 if __name__ == "__main__":
     main(
-        input_path="./data/documents/30题的测试集.docx",
+        input_path="./data/documents/100题的测试集.docx",
         questions_out="./data/output/questions.json",
         statements_out="./data/output/statements.json",
     )

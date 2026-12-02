@@ -75,22 +75,22 @@ def print_rerank_table(query, before, after):
 
 if __name__ == "__main__":
     # 示例：模拟一个 RRF 表
-    query = "ZTNA 不支持与哪个产品联动?"
+    query = "类型1不支持与哪个产品联动?"
     rrf_table = [
         {"record_id": "p1_001_k", "rrf_score": 0.01639, "source": "both",
-         "content": "针对问题「ZTNA 不支持与哪个产品联动?」，正确答案是：A.VPN。",
+         "content": "针对问题「类型1不支持与哪个产品联动?」，正确答案是：A.VPN。",
          "metadata": {}},
         {"record_id": "p1_025_k", "rrf_score": 0.01563, "source": "both",
-         "content": "针对问题「ZTNA多因子认证中，哪种认证方式不支持?」，正确答案是：D.扫码认证。",
+         "content": "针对问题「类型1多因子认证中，哪种认证方式不支持?」，正确答案是：D.扫码认证。",
          "metadata": {}},
         {"record_id": "p1_004_k", "rrf_score": 0.01129, "source": "vector",
-         "content": "针对问题「ZTNA 的短信认证支持哪种认证方式?」，正确答案是：B.阿里云。",
+         "content": "针对问题「类型1的短信认证支持哪种认证方式()?」，正确答案是：B.阿里云。",
          "metadata": {}},
         {"record_id": "p1_006_k", "rrf_score": 0.00781, "source": "bm25",
-         "content": "针对问题「如果用户要开启 ZTNA 的 SPA 敲门功能...」，正确答案是：C.UDP+TCP SPA 端口敲门。",
+         "content": "针对问题「如果用户要开启类型1的SPA敲门功能...」，正确答案是：C.仅TCP SPA端囗敲门。",
          "metadata": {}},
         {"record_id": "p1_030_k", "rrf_score": 0.00769, "source": "vector",
-         "content": "针对问题「关于零信任应用发布，以下说法错误的是...」，正确答案是：D.零信任支持WEB应用开启SPA访问。",
+         "content": "针对问题「关于公司软件应用发布，以下说法错误的是...」，正确答案是：D.公司软件支持WEB应用开启SPA访问。",
          "metadata": {}},
     ]
 

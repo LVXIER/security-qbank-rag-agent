@@ -19,6 +19,14 @@ env/
 # Download bge-reranker-v2-m3 from HuggingFace or ModelScope instead.
 pythonProject/model/
 
+# Question-bank content and generated data (do not publish)
+pythonProject/data/
+pythonProject/chroma_db/
+pythonProject/bm25_index.pkl
+
+# Generated evaluation outputs
+pythonProject/eval_*.json
+
 # OS
 .DS_Store
 Thumbs.db

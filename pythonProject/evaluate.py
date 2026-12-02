@@ -13,7 +13,7 @@ BM25_PATH = BASE / "bm25_index.pkl"
 EMBEDDING_MODEL = "paraphrase-multilingual-MiniLM-L12-v2"
 COLLECTION_NAME = "ngsoc_statements"
 
-TOP_K = 7   # 评估的 K，算 Recall@5
+TOP_K = 5   # 评估的 K，算 Recall@5
 
 
 # ============ 指标函数 ============
