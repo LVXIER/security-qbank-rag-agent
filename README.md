@@ -1,7 +1,7 @@
 # 企业安全题库 RAG + Agent 智能问答系统
 
-> 个人项目说明 · 面试材料  
-> 代码仓库：`rag3_min_test`
+> 个人项目说明
+> 代码仓库：`security-qbank-rag-agent`
 
 ---
 
